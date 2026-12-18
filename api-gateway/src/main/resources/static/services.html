@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ef">
+  <title>Service status — Morrow</title>
+  <link rel="stylesheet" href="/styles.css?v=storefront-4">
+  <script src="/app.js?v=storefront-4" defer></script>
+</head>
+<body data-page="services">
+  <div id="site-header"></div>
+  <main class="page-width page-main">
+    <div class="breadcrumb"><a href="/">Home</a><span>/</span><span>Service status</span></div>
+    <div class="page-title-row"><div><p class="eyebrow">DEVELOPMENT WORKBENCH</p><h1>Behind the <em>store.</em></h1><p class="muted-copy">A quick look at the services that power this storefront.</p></div><button id="refresh-services" class="button button-dark" type="button">Refresh status</button></div>
+    <section id="service-grid" class="service-grid">
+      <article class="service-card" data-service="gateway"><span class="service-icon">01</span><div><h2>API Gateway</h2><p>Port 8080 · health endpoint</p></div><span class="service-state checking">Checking</span></article>
+      <article class="service-card" data-service="users"><span class="service-icon">02</span><div><h2>User service</h2><p>Port 8081 · account & authentication</p></div><span class="service-state checking">Checking</span></article>
+      <article class="service-card" data-service="products"><span class="service-icon">03</span><div><h2>Product service</h2><p>Port 8082 · catalog</p></div><span class="service-state checking">Checking</span></article>
+      <article class="service-card" data-service="inventory"><span class="service-icon">04</span><div><h2>Inventory service</h2><p>Port 8083 · stock levels</p></div><span class="service-state checking">Checking</span></article>
+      <article class="service-card" data-service="orders"><span class="service-icon">05</span><div><h2>Order service</h2><p>Port 8084 · order lifecycle</p></div><span class="service-state checking">Checking</span></article>
+      <a class="service-card service-link" href="http://localhost:8761" target="_blank" rel="noreferrer"><span class="service-icon">06</span><div><h2>Discovery server</h2><p>Port 8761 · open Eureka dashboard ↗</p></div><span class="service-state linked">Open</span></a>
+    </section>
+    <p id="services-checked" class="service-timestamp"></p>
+  </main>
+  <div id="site-footer"></div>
+  <div id="toast-region" aria-live="polite"></div>
+</body>
+</html>

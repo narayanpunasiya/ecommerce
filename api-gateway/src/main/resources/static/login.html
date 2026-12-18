@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ef">
+  <title>Sign in — Morrow</title>
+  <link rel="stylesheet" href="/styles.css?v=storefront-4">
+  <script src="/app.js?v=storefront-4" defer></script>
+</head>
+<body data-page="login">
+  <div id="site-header"></div>
+  <main class="auth-page page-width">
+    <div class="auth-photo">
+      <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=88" alt="Quiet, welcoming living space">
+      <div class="auth-photo-caption"><span>A HOME FOR THE THINGS YOU LOVE</span><span>MORROW · EST. EVERY DAY</span></div>
+    </div>
+    <section class="auth-card">
+      <p class="eyebrow">YOUR MORROW ACCOUNT</p>
+      <h1 id="auth-title">Welcome <em>back.</em></h1>
+      <p id="auth-subtitle" class="muted-copy">Sign in to see your orders and keep your favourites close.</p>
+      <div class="auth-switch" role="tablist" aria-label="Account action">
+        <button type="button" class="auth-tab active" data-auth-mode="login">Sign in</button>
+        <button type="button" class="auth-tab" data-auth-mode="register">Create account</button>
+      </div>
+      <form id="login-form" class="form-stack">
+        <label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+        <label>Password<input name="password" type="password" autocomplete="current-password" placeholder="Your password" required></label>
+        <button class="button button-dark button-full" type="submit">Sign in <span aria-hidden="true">→</span></button>
+      </form>
+      <form id="register-form" class="form-stack" hidden>
+        <label>Your name<input name="name" autocomplete="name" placeholder="How should we address you?" required></label>
+        <label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+        <label>Password<input name="password" type="password" minlength="8" autocomplete="new-password" placeholder="At least 8 characters" required></label>
+        <p class="form-note">Your account is created with the standard customer role.</p>
+        <button class="button button-dark button-full" type="submit">Create account <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="auth-privacy">By continuing, you agree to shop thoughtfully. This is a demo storefront; no payment details are collected.</p>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <div id="toast-region" aria-live="polite"></div>
+</body>
+</html>

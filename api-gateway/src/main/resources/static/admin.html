@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ef">
+  <title>Studio — Morrow</title>
+  <link rel="stylesheet" href="/styles.css?v=storefront-4">
+  <script src="/app.js?v=storefront-4" defer></script>
+</head>
+<body data-page="admin">
+  <div id="site-header"></div>
+  <main class="page-width page-main">
+    <div class="breadcrumb"><a href="/">Home</a><span>/</span><span>Studio</span></div>
+    <div class="page-title-row"><div><p class="eyebrow">CATALOG & INVENTORY</p><h1>The <em>studio.</em></h1></div><button id="new-product-button" class="button button-dark" type="button" hidden>Add a piece <span aria-hidden="true">+</span></button></div>
+    <div id="admin-access-message" class="callout" hidden></div>
+    <section id="admin-workspace" class="admin-layout" hidden>
+      <form id="product-form" class="admin-form">
+        <div><p class="eyebrow">PRODUCT DETAILS</p><h2 id="product-form-title">Add a new piece</h2></div>
+        <input name="id" type="hidden">
+        <label>Name<input name="name" required></label>
+        <label>Category<input name="category" required></label>
+        <label>Price (INR)<input name="price" type="number" min="0.01" step="0.01" required></label>
+        <label>Description<textarea name="description" rows="3"></textarea></label>
+        <div class="form-actions"><button class="button button-dark" type="submit">Save piece</button><button id="clear-product-form" class="button button-outline" type="button">Clear</button></div>
+      </form>
+      <section class="admin-list-wrap">
+        <div class="admin-list-heading"><div><p class="eyebrow">LIVE CATALOG</p><h2>Pieces in the shop</h2></div><button id="reload-admin" class="button button-outline" type="button">Refresh</button></div>
+        <div id="admin-products" class="admin-products"><div class="loading-state">Loading catalog…</div></div>
+      </section>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <div id="toast-region" aria-live="polite"></div>
+</body>
+</html>

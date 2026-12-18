@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ef">
+  <title>Shop the collection — Morrow</title>
+  <link rel="stylesheet" href="/styles.css?v=storefront-4">
+  <script src="/app.js?v=storefront-4" defer></script>
+</head>
+<body data-page="products">
+  <div id="site-header"></div>
+  <main class="page-width page-main">
+    <div class="breadcrumb"><a href="/">Home</a><span>/</span><span>Shop</span></div>
+    <section class="listing-intro">
+      <div><p class="eyebrow">THE MORROW COLLECTION</p><h1>Good things, <em>chosen well.</em></h1><p>Useful, beautiful pieces for a life well lived.</p></div>
+      <span class="listing-count" id="product-count"></span>
+    </section>
+    <div class="catalog-toolbar">
+      <div id="category-chips" class="category-chips" aria-label="Filter products by category"></div>
+      <label class="sort-control">Sort by
+        <select id="sort-products" aria-label="Sort products">
+          <option value="featured">Featured</option>
+          <option value="price-low">Price: low to high</option>
+          <option value="price-high">Price: high to low</option>
+          <option value="name">Name</option>
+        </select>
+      </label>
+    </div>
+    <div id="catalog-products" class="product-grid product-grid-wide">
+      <div class="loading-state">Loading the collection…</div>
+    </div>
+    <div id="catalog-empty" class="empty-state" hidden>No pieces found. Try another search or category.</div>
+  </main>
+  <div id="site-footer"></div>
+  <div id="toast-region" aria-live="polite"></div>
+</body>
+</html>

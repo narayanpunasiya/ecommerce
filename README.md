@@ -27,5 +27,8 @@ Add the generated value to `JWT_SECRET` in `.env`, then start the databases, Kaf
 .\start-all.ps1
 ```
 
-Open the service console at <http://localhost:8080>.
-The console supports account registration/sign-in, product search and management, inventory checks/updates, and order placement/history/cancellation. Product and inventory changes require an ADMIN account.
+Open the Morrow storefront at <http://localhost:8080>.
+
+The storefront has separate home, shop, product detail, sign-in/registration, bag, orders, account, and admin studio pages. The shop uses product and order APIs through the gateway; bag contents are saved in the current browser. The service status page is available at <http://localhost:8080/services.html>, and the Eureka dashboard at <http://localhost:8761>.
+
+Product photography is loaded from Unsplash and requires an internet connection. This demo supports account registration/sign-in, catalog browsing and search, cart-based order placement, order history and cancellation, and ADMIN-only product and inventory management. Checkout exercises the order service but does not collect payment.
