@@ -1,0 +1,15 @@
+.gradle/
+build/
+.idea/
+.vscode/
+*.iml
+*.class
+*.log
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+out/
